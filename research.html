@@ -177,16 +177,21 @@
 
 
     <div class="subsection" id="lasers">
-      <h3>Laser Systems and Stabilization</h3>
+      <h3>Laser Systems, Frequency Stabilization and Electronics</h3>
       <p>I initially worked on assembling external cavity diode lasers (ECDLs) and setting up saturation absorption spectroscopy setups for laser frequency stabilization. In addition, I designed and built a low-noise analog lockbox to stabilize the laser locks. We use home-built analog circuits and commercial lock-in amplifiers; we dither the laser current with the lock-in and extract an error signal. The lock-box uses a double integrator that strictly cuts off at the piezoelectric transducer resonance frequency. </p> 
       
       <p>The main challenge in designing a lock-box was determining the frequency responses of different circuit components. In the future, I would like to use an FPGA as a lock-in amplifier and a lock-box in the same time. With a higher-bandwidth lock-in amplifier, one can correct higher frequency signals too. Higher frequency corrections would allows us to add a fast feedback to the current as well the slow feedback at the piezo. Lastly, 
       An ECDL mode hop detector such as in this <a href="https://opg.optica.org/ao/abstract.cfm?uri=ao-46-33-7997" style="color:#62b6cb;">paper</a>  can be used to further improve the experiment by detecting and minimizing mode hops. 
       
       </p>
+
+      <p>
+        Another fun project we worked on was a MOSFET-based magnetic field shim current driver. We needed to change the shim magnetic field settings with a TTL pulse. I found a car battery charger cicuit online, got an analog switch chip and hooked up the TTL to the switch, which was chaning between different current settings. It's fall time is pretty good and it's been really reliable.
+        
+      </p>
        <figure class="wide">
-          <img src="circuit.png" >
-          <figcaption>The latest iteration of my lockbox circuit.</figcaption>
+          <img src="Shim_circuit.jpg" >
+          <figcaption>The latest iteration our Shim Driver circuit. We drew the diagram on a piece of paper and hand-soldered it. So I can't find the diagram now. Also this is properly boxed now, this monstrosity is no longer there. </figcaption>
         </figure>
     </div>
 
