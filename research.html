@@ -131,23 +131,23 @@
 
   <section>
     <h2>Research</h2>
-    <p>My current research focuses on experiments exploring collective quantum interactions in rubidium-87 atoms. We begin by cooling the atoms in a magneto-optical trap (MOT) using standard laser-cooling techniques, and then perform studies on collective emission and absorption phenomena. Since we built everything ourselves, our experiment is very low-cost. In the meantime, we learned a lot of things and had so much fun.</p>
+    <p>My current research focuses on experiments exploring collective quantum interactions in rubidium-87 atoms. We begin by cooling the atoms in a magneto-optical trap (MOT) using standard laser-cooling techniques, and then perform studies on collective emission and absorption phenomena. Since we built everything ourselves, our experiment is very low-cost. Along the way, we learned a lot of things and had so much fun.</p>
 
 <div class="subsection" id="collective">
       <h3>Collective Dynamics</h3>
-      <p>Research in collective quantum effects in neutral atoms is based on the earlier pioneering <a href="https://journals.aps.org/pr/abstract/10.1103/PhysRev.93.99" style="color:#62b6cb;">work</a> of Dicke. Further theory background of these processes can be found in the  <a href="https://www.sciencedirect.com/science/article/abs/pii/0370157382901028" style="color:#62b6cb;">review</a> Esentially while a single emitter decaying exponentially, multiple emitters interact and the emitters with the same phase decay faster in early times(superradiance), and the remaning emitters that have opposite phases decay slower at later times(subradiance). This makes the decay curve of a collective ensamble deviate from an exponential curve. Subradiantce-dominated emitter geometries can be exploited to increase quantum memory storage times. In addition, these types of interactions demonstrate <a href="https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.3.010338" style="color:#62b6cb;">spatial coherence </a>), which can have a lot of applications that I won't talk about here.    
+      <p>Research on collective quantum effects in neutral atoms is based on the earlier pioneering <a href="https://journals.aps.org/pr/abstract/10.1103/PhysRev.93.99" style="color:#62b6cb;">work</a> of Dicke. Further theoretical background on these processes can be found in this <a href="https://www.sciencedirect.com/science/article/abs/pii/0370157382901028" style="color:#62b6cb;">review</a>. Essentially, while a single emitter decays exponentially, multiple emitters interact: the emitters with the same phase decay faster at early times (superradiance), and the remaining emitters with opposite phases decay more slowly at later times (subradiance). This makes the decay curve of a collective ensemble deviate from an exponential. Subradiance-dominated emitter geometries can be exploited to increase quantum memory storage times. In addition, these types of interactions demonstrate <a href="https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.3.010338" style="color:#62b6cb;">spatial coherence</a>, which can have a lot of applications that I won't talk about here.
       <figure class="wide">
           <img src="david.png" >
-          <figcaption>Superradiance and subradiant decay deviation from a single=atom decay curve (from this <a href="https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.3.010338" style="color:#62b6cb;">paper</a>)</figcaption>
+          <figcaption>Superradiant and subradiant deviations from the single-atom decay curve (from this <a href="https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.3.010338" style="color:#62b6cb;">paper</a>).</figcaption>
         </figure>
-      
+
       </p>
     </div>
 
 
     <div class="subsection" id="mot">
       <h3>Magneto-Optical Trap</h3>
-      <p>Afterward, we assembled the optical setup for the MOT and continuously optimized it to achieve lower temperatures by using various cooling techniques. Our lowest temperature is around 8μK. </p>
+      <p>We assembled the optical setup for the MOT and continuously optimized it to achieve lower temperatures using various cooling techniques. Our lowest temperature is around 8&nbsp;μK.</p>
       <div class="figure-row">
         <figure class="wide">
           <img src="setup.png" >
@@ -162,7 +162,7 @@
 
     <div class="subsection" id="lattices">
       <h3>Optical Tweezer Arrays</h3>
-      <p>In October 2024, we successfully trapped atoms in a far-off-resonant optical trap. By spring 2025, we achieved our first optical tweezer arrays, and we are currently working on creating more tightly confined lattices to investigate collective quantum interactions in these systems. We use a amplitude passive mask and a cheap multimode laser to produce the arryas. Further information can be found in this <a href="https://journals.aps.org/pra/abstract/10.1103/PhysRevA.105.063111" style="color:#62b6cb;">paper</a></p>
+      <p>In October 2024, we successfully trapped atoms in a far-off-resonant optical trap. By spring 2025, we had achieved our first optical tweezer arrays, and we are currently working on creating more tightly confined lattices to investigate collective quantum interactions in these systems. We use a passive amplitude mask and a cheap multimode laser to produce the arrays. Further information can be found in this <a href="https://journals.aps.org/pra/abstract/10.1103/PhysRevA.105.063111" style="color:#62b6cb;">paper</a>.</p>
       <div class="figure-row">
         <figure>
           <img src="15micron.png" >
@@ -178,24 +178,21 @@
 
     <div class="subsection" id="lasers">
       <h3>Laser Systems, Frequency Stabilization and Electronics</h3>
-      <p>I initially worked on assembling external cavity diode lasers (ECDLs) and setting up saturation absorption spectroscopy setups for laser frequency stabilization. In addition, I designed and built a low-noise analog lockbox to stabilize the laser locks. We use home-built analog circuits and commercial lock-in amplifiers; we dither the laser current with the lock-in and extract an error signal. The lock-box uses a double integrator that strictly cuts off at the piezoelectric transducer resonance frequency. </p> 
-      
-      <p>The main challenge in designing a lock-box was determining the frequency responses of different circuit components. In the future, I would like to use an FPGA as a lock-in amplifier and a lock-box in the same time. With a higher-bandwidth lock-in amplifier, one can correct higher frequency signals too. Higher frequency corrections would allows us to add a fast feedback to the current as well the slow feedback at the piezo. Lastly, 
-      An ECDL mode hop detector such as in this <a href="https://opg.optica.org/ao/abstract.cfm?uri=ao-46-33-7997" style="color:#62b6cb;">paper</a>  can be used to further improve the experiment by detecting and minimizing mode hops. 
-      
+      <p>I initially worked on assembling external cavity diode lasers (ECDLs) and setting up saturation absorption spectroscopy setups for laser frequency stabilization. In addition, I designed and built a low-noise analog lockbox to stabilize the laser locks. We use home-built analog circuits and commercial lock-in amplifiers; we dither the laser current with the lock-in and extract an error signal. The lockbox uses a double integrator that strictly cuts off at the resonance frequency of the piezoelectric transducer.</p>
+
+      <p>The main challenge in designing the lockbox was determining the frequency responses of the different circuit components. In the future, I would like to use an FPGA as both a lock-in amplifier and a lockbox at the same time. With a higher-bandwidth lock-in amplifier, one can correct higher-frequency signals too. Higher-frequency corrections would allow us to add fast feedback to the current as well as slow feedback to the piezo. Lastly, an ECDL mode-hop detector, such as the one in this <a href="https://opg.optica.org/ao/abstract.cfm?uri=ao-46-33-7997" style="color:#62b6cb;">paper</a>, could further improve the experiment by detecting and minimizing mode hops.
       </p>
 
       <p>
-        Another fun project we worked on was a MOSFET-based magnetic field shim current driver. We needed to change the shim magnetic field settings with a TTL pulse. I found a car battery charger cicuit online, got an analog switch chip and hooked up the TTL to the switch, which was chaning between different current settings. It's fall time is pretty good and it's been really reliable.
-        
+        Another fun project we worked on was a MOSFET-based magnetic field shim current driver. We needed to change the shim magnetic field settings with a TTL pulse. I found a car battery charger circuit online, got an analog switch chip, and hooked the TTL up to the switch, which switches between different current settings. Its fall time is pretty good, and it's been really reliable.
       </p>
        <figure class="wide">
           <img src="Shim_circuit.jpg" >
-          <figcaption>The latest iteration our Shim Driver circuit. We drew the diagram on a piece of paper and hand-soldered it. So I can't find the diagram now. Also this is properly boxed now, this monstrosity is no longer there. </figcaption>
+          <figcaption>The latest iteration of our shim driver circuit. We drew the diagram on a piece of paper and hand-soldered it, so I can't find the diagram now. It's also properly boxed now; this monstrosity is no longer there.</figcaption>
         </figure>
     </div>
 
-    
+
 
     <div class="subsection" id="earlier">
       <h3>Earlier Projects</h3>
