@@ -137,30 +137,13 @@
       <h3>Collective Dynamics</h3>
       <p>Research in collective quantum effects in neutral atoms is based on the earlier pioneering <a href="https://journals.aps.org/pr/abstract/10.1103/PhysRev.93.99" style="color:#62b6cb;">work</a> of Dicke. Further theory background of these processes can be found in the  <a href="https://www.sciencedirect.com/science/article/abs/pii/0370157382901028" style="color:#62b6cb;">review</a> Esentially while a single emitter decaying exponentially, multiple emitters interact and the emitters with the same phase decay faster in early times(superradiance), and the remaning emitters that have opposite phases decay slower at later times(subradiance). This makes the decay curve of a collective ensamble deviate from an exponential curve. Subradiantce-dominated emitter geometries can be exploited to increase quantum memory storage times. In addition, these types of interactions demonstrate <a href="https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.3.010338" style="color:#62b6cb;">spatial coherence </a>), which can have a lot of applications that I won't talk about here.    
       <figure class="wide">
-          <img src="david" >
+          <img src="david.png" >
           <figcaption>Superradiance and subradiant decay deviation from a single=atom decay curve (from this <a href="https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.3.010338" style="color:#62b6cb;">paper</a>)</figcaption>
         </figure>
       
       </p>
     </div>
 
-
-
-
-    
-    <div class="subsection" id="lasers">
-      <h3>Laser Systems and Stabilization</h3>
-      <p>I initially worked on assembling external cavity diode lasers (ECDLs) and setting up saturation absorption spectroscopy setups for laser frequency stabilization. In addition, I designed and built a low-noise analog lockbox to stabilize the laser locks. We use home-built analog circuits and commercial lock-in amplifiers; we dither the laser current with the lock-in and extract an error signal. The lock-box uses a double integrator that strictly cuts off at the piezoelectric transducer resonance frequency. </p> 
-      
-      <p>The main challenge in designing a lock-box was determining the frequency responses of different circuit components. In the future, I would like to use an FPGA as a lock-in amplifier and a lock-box in the same time. With a higher-bandwidth lock-in amplifier, one can correct higher frequency signals too. Higher frequency corrections would allows us to add a fast feedback to the current as well the slow feedback at the piezo. Lastly, 
-      An ECDL mode hop detector such as in this <a href="https://opg.optica.org/ao/abstract.cfm?uri=ao-46-33-7997" style="color:#62b6cb;">paper</a>  can be used to further improve the experiment by detecting and minimizing mode hops. 
-      
-      </p>
-       <figure class="wide">
-          <img src="circuit.png" >
-          <figcaption>The latest iteration of my lockbox circuit.</figcaption>
-        </figure>
-    </div>
 
     <div class="subsection" id="mot">
       <h3>Magneto-Optical Trap</h3>
@@ -192,6 +175,22 @@
       </div>
     </div>
 
+
+    <div class="subsection" id="lasers">
+      <h3>Laser Systems and Stabilization</h3>
+      <p>I initially worked on assembling external cavity diode lasers (ECDLs) and setting up saturation absorption spectroscopy setups for laser frequency stabilization. In addition, I designed and built a low-noise analog lockbox to stabilize the laser locks. We use home-built analog circuits and commercial lock-in amplifiers; we dither the laser current with the lock-in and extract an error signal. The lock-box uses a double integrator that strictly cuts off at the piezoelectric transducer resonance frequency. </p> 
+      
+      <p>The main challenge in designing a lock-box was determining the frequency responses of different circuit components. In the future, I would like to use an FPGA as a lock-in amplifier and a lock-box in the same time. With a higher-bandwidth lock-in amplifier, one can correct higher frequency signals too. Higher frequency corrections would allows us to add a fast feedback to the current as well the slow feedback at the piezo. Lastly, 
+      An ECDL mode hop detector such as in this <a href="https://opg.optica.org/ao/abstract.cfm?uri=ao-46-33-7997" style="color:#62b6cb;">paper</a>  can be used to further improve the experiment by detecting and minimizing mode hops. 
+      
+      </p>
+       <figure class="wide">
+          <img src="circuit.png" >
+          <figcaption>The latest iteration of my lockbox circuit.</figcaption>
+        </figure>
+    </div>
+
+    
 
     <div class="subsection" id="earlier">
       <h3>Earlier Projects</h3>
